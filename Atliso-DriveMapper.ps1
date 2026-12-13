@@ -1,3 +1,18 @@
+<#PSScriptInfo
+.VERSION 1.0.1
+.GUID 80b16dac-d825-43c9-8cd1-fa30f25bb5f7
+.AUTHOR Atliso
+.COMPANYNAME Atliso
+.COPYRIGHT (c) 2026 Atliso. MIT License.
+.TAGS Intune DriveMapping NetworkDrive GPO Migration Windows11
+.LICENSEURI https://github.com/Atliso-Dev/drive-mapper/blob/main/LICENSE
+.PROJECTURI https://atliso.com/blog/deploying-drive-mappings-via-intune
+.EXTERNALMODULEDEPENDENCIES
+.REQUIREDSCRIPTS
+.EXTERNALSCRIPTDEPENDENCIES
+.RELEASENOTES Script metadata for the PowerShell Gallery. No change to what the script does.
+#>
+
 <#
 .SYNOPSIS
     Atliso Drive Mapper - maps network drives on Intune-managed Windows devices.
